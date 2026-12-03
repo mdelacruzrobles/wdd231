@@ -197,7 +197,11 @@ function displayForecast(data) {
         forecastContainer.appendChild(card);
     });
 }
-if (currentTemp && weatherIcon) {
+const timeStamp = document.querySelector('#timestamp');
+if (timeStamp) {
+    timeStamp.value = today.toISOString();
+}
+    if (currentTemp && weatherIcon) {
     apiFetch();
 }
 if (document.querySelector('#forecast')) {

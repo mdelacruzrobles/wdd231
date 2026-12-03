@@ -1,0 +1,41 @@
+/* Basic page setup */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #FFFFFF;
+    color: #14243A;
+    margin: 0;
+    padding: 20px;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+header {
+    background-color: #14243A;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 25px;
+}
+
+section {
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 900px;
+    border-bottom: 1px solid #ddd;
+}
+
+h2 {
+    color: #16A34A;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 15px auto 30px;
+}
