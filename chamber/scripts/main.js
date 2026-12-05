@@ -1,14 +1,22 @@
 const navbuttom  = document.querySelector('#ham-btn');
 const navlink  = document.querySelector('#nav-bar');
-navbuttom.addEventListener('click', () => {
-    navbuttom.classList.toggle('show');
-    navlink.classList.toggle('show');
-});
+if (navbuttom && navlink) {
+    navbuttom.addEventListener('click', () => {
+        navbuttom.classList.toggle('show');
+        navlink.classList.toggle('show');
+    });
+}
 const year = document.querySelector("#currentyear");
 const today = new Date();
 const modified = document.querySelector('#lastModified')
-year.innerHTML = today.getFullYear();
-modified.innerHTML = document.lastModified;
+if (year) {
+    year.textContent = today.getFullYear();
+}
+
+if (modified) {
+    modified.textContent = document.lastModified;
+}
+
 const gridButton = document.querySelector('#grid');
 const listButton = document.querySelector('#list');
 if (gridButton && listButton) {
@@ -197,6 +205,43 @@ function displayForecast(data) {
         forecastContainer.appendChild(card);
     });
 }
+const dialogs = document.querySelectorAll('dialog');
+const links = document.querySelectorAll('.learn-more');
+links.forEach((link) => {
+    link.addEventListener('click', (event) => {
+        event.preventDefault();
+        const dialog = document.querySelector(link.getAttribute('href'));
+        dialog.showModal();
+    });
+});
+const closeButtons = document.querySelectorAll('dialog button');
+
+closeButtons.forEach((button) => {
+    button.addEventListener('click', () => {
+        const dialog = button.closest('dialog');
+        dialog.close();
+    });
+});
+
+const applicationDetails = document.querySelector('#application-details');
+if (applicationDetails) {
+    const params = new URLSearchParams(window.location.search);
+    const fields = [
+        ['First Name', 'fname'],
+        ['Last Name', 'lname'],
+        ['Email', 'email'],
+        ['Phone', 'tel'],
+        ['Organization', 'organization'],
+        ['Membership', 'membership'],
+        ['Submission Date', 'timestamp']
+    ];
+    fields.forEach(([label, name]) => {
+        const paragraph = document.createElement('p');
+        paragraph.textContent = `${label}: ${params.get(name) || 'Not provided'}`;
+        applicationDetails.appendChild(paragraph);
+    });
+}
+
 const timeStamp = document.querySelector('#timestamp');
 if (timeStamp) {
     timeStamp.value = today.toISOString();

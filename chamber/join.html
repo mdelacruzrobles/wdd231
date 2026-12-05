@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Miguel De La Cruz">
-    <meta name="description" content="Explore Stratford's Business Directory to find local businesses, discover community events, and connect with the Stratford Chamber of Commerce.">
+    <meta name="description" content="Join the Stratford Chamber of Commerce to connect with local businesses, explore membership benefits, and grow your business through community networking opportunities.">
     <link rel="stylesheet" href="styles/normalize.css">
     <link rel="stylesheet" href="styles/base.css">
     <link rel="stylesheet" href="styles/large.css">
@@ -35,7 +35,7 @@
     </nav>
     </header>
     <main>
-        <form action="thankyou.html" method="get">
+        <form class="join-form" action="thankyou.html" method="get">
             <label for="firstName">First Name:
                 <input type="text" id="firstName" name="fname" title="Enter your first name" autocomplete="given-name" required>
             </label>
@@ -72,7 +72,7 @@
         <div class="membership-cards">
             <section class="membership-card">
                 <h2>Non-Profit Membership Level</h2>
-                <a href="#np-modal">Learn More</a>
+                <a href="#np-modal" class="learn-more">Learn More</a>
                 <dialog id="np-modal">
                     <h3>Non Profit Membership</h3>
                     <button type="button" aria-label="Close dialog">X</button>
@@ -84,9 +84,9 @@
             </section>
             <section class="membership-card">
                 <h2>Bronze Membership Level</h2>
-                <a href="#br-modal">Learn More</a>
+                <a href="#br-modal" class="learn-more">Learn More</a>
                 <dialog id="br-modal">
-                    <h3>Non Profit Membership</h3>
+                    <h3>Bronze Membership</h3>
                     <button type="button" aria-label="Close dialog">X</button>
                     <p>Standard business directory listing.</p>
                     <p>Access to community networking events.</p>
@@ -97,7 +97,7 @@
             </section>
             <section class="membership-card">
                 <h2>Silver Membership Level</h2>
-                <a href="#sl-modal">Learn More</a>
+                <a href="#sl-modal" class="learn-more">Learn More</a>
                 <dialog id="sl-modal">
                     <h3>Silver Membership</h3>
                     <button type="button" aria-label="Close dialog">X</button>
@@ -110,7 +110,7 @@
             </section>
             <section class="membership-card">
                 <h2>Gold Membership Level</h2>
-                <a href="#gl-modal">Learn More</a>
+                <a href="#gl-modal" class="learn-more">Learn More</a>
                 <dialog id="gl-modal">
                     <h3>Gold Membership</h3>
                     <button type="button" aria-label="Close dialog">X</button>
@@ -124,6 +124,25 @@
             </section>
         </div>
     </main>
-    
+    <footer>
+    <div class="footer-grid1">
+        <p id="title">Stratford Chamber of Commerce</p>
+        <p>850 Main st</p>
+        <p>Stratford, CT 06615</p>
+        <p>info@stratfordchamberofcommerce.org</p>
+        <p>2033942399</p>
+    </div>
+    <div class="social">
+        <a href="https://github.com/mdelacruzrobles" target="_blank"><img src="images/github.svg" alt="Github" width="16" height="16"></a>
+        <a href="https://www.facebook.com/miguel.delacruz.3538" target="_blank"><img src="images/facebook.svg" alt="Facebook" width="16" height="16"></a>
+        <a href="https://www.instagram.com/mickydlacruz/" target="_blank"><img src="images/instagram.svg" alt="Instagram" width="16" height="16"></a>
+    </div>
+    <div class="footer-grid2">
+        <p>WDD231 Class Project</p>
+        <p>Miguel De La Cruz</p>
+        <p>&copy;<span id="currentyear"></span> Stratford Chamber of Commerce</p>
+        <p id="lastModified"></p>
+    </div>
+</footer>
 </body>
 </html>

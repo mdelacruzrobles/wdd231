@@ -300,3 +300,187 @@ footer p {
 #title {
     font-weight: 800;
 }
+
+/************************************THANK YOU PAGE *************************/
+
+
+#application-details {
+    background-color: #F1F5F9;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin: 1.5rem auto;
+    max-width: 600px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+#application-details p {
+    padding: 0.7rem;
+    border-bottom: 1px solid #d1d5db;
+    margin: 0;
+    line-height: 1.5;
+}
+
+#application-details p:last-child {
+    border-bottom: none;
+}
+
+main section {
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+main h1 {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+main > p {
+    text-align: center;
+    margin: 1rem;
+}
+
+/********************* JOIN PAGE ******************************/
+
+.join-container {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+.join-container h1 {
+    text-align: center;
+    color: #3c4061;
+    margin-bottom: 2rem;
+}
+
+.join-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+/* FORM */
+
+.join-form {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e2e8f0;
+}
+
+.join-form h2 {
+    color: #3c4061;
+    margin-bottom: 1.5rem;
+}
+
+.join-form label {
+    display: block;
+    font-weight: 600;
+    color: #3c4061;
+    margin: 1.2rem 0 0.5rem;
+}
+
+.join-form input,
+.join-form select,
+.join-form textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.9rem 1rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: #f8fafc;
+    font: inherit;
+    font-size: 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.join-form input:focus,
+.join-form select:focus,
+.join-form textarea:focus {
+    outline: none;
+    border-color: #3c4061;
+    box-shadow: 0 0 0 3px rgba(60, 64, 97, 0.15);
+    background: white;
+}
+
+.join-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.join-form button {
+    display: block;
+    width: 100%;
+    margin-top: 1.8rem;
+    padding: 1rem;
+    background: #3c4061;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.join-form button:hover {
+    background: #FACC15;
+    color: #3c4061;
+}
+
+/* MEMBERSHIP CARDS */
+
+.membership-cards {
+    display: grid;
+    gap: 1rem;
+}
+
+.membership-cards section {
+    background-color: #F1F5F9;
+    padding: 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+    border-top: 5px solid #3c4061;
+}
+
+.membership-cards a {
+    display: inline-block;
+    margin-top: 0.8rem;
+    padding: 0.6rem 1rem;
+    background-color: #3c4061;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.membership-cards a:hover {
+    background-color: #FACC15;
+    color: #3c4061;
+}
+
+/* DIALOGS */
+
+dialog {
+    max-width: 450px;
+    width: 85%;
+    border: none;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+}
+
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+dialog button {
+    background-color: #3c4061;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
