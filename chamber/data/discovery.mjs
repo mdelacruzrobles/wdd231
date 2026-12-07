@@ -18,7 +18,7 @@ export const attractions = [
         name: "Roosevelt Forest",
         address: "700 Peters Lane, Stratford, CT 06614",
         description: "Discover wooded trails, ponds, and wildlife at this local destination for hiking and enjoying nature.",
-        image: "roosevelt.webp",
+        image: "rosevelt.webp",
         imageAlt: "Wooded hiking trail at Roosevelt Forest"
     },
     {
@@ -32,28 +32,28 @@ export const attractions = [
         name: "Shakespeare Park",
         address: "Shakespeare Drive, Stratford, CT",
         description: "Visit a waterfront park with open green space and scenic views, perfect for relaxing and enjoying the outdoors.",
-        image: "shakespeare-park.webp",
+        image: "shakespeare.webp",
         imageAlt: "Waterfront scenery at Shakespeare Park"
     },
     {
         name: "Longbrook Park",
         address: "103 Glendale Road, Stratford, CT 06614",
         description: "Spend time outdoors at this community park with green spaces, ponds, playgrounds, and recreational areas.",
-        image: "longbrook-park.webp",
+        image: "longbrook.webp",
         imageAlt: "Green space and pond at Longbrook Park"
     },
     {
         name: "Captain David Judson House",
         address: "967 Academy Hill, Stratford, CT 06615",
         description: "Explore an important historic house and learn about Stratford's history through its architecture and exhibits.",
-        image: "judson-house.webp",
+        image: "davidhudson.webp",
         imageAlt: "Historic Captain David Judson House"
     },
     {
         name: "Stratford Seawall",
         address: "Lordship Boulevard waterfront, Stratford, CT",
         description: "Enjoy coastal scenery, waterfront views, and peaceful walks along Stratford's shoreline.",
-        image: "stratford-seawall.webp",
+        image: "seawall.webp",
         imageAlt: "Coastal scenery along Stratford's seawall"
     }
 ];

@@ -116,5 +116,42 @@
     .membership-cards {
         grid-template-columns: 1fr 1fr;
     }
+    /********************* DISCOVER PAGE *********************/
 
+    .discover-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+            "card1 card2"
+            "card3 card4"
+            "card5 card6"
+            "card7 card8";
+        align-items: stretch;
+    }
+     @media (hover: hover) and (pointer: fine) {
+        .discover-card img {
+            transition: transform 0.3s ease;
+        }
+
+        .discover-card img:hover {
+            transform: scale(1.05);
+        }
+    }
+}
+@media only screen and (min-width: 64rem) {
+    .discover-grid {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-areas:
+            "card1 card2 card3"
+            "card4 card5 card6"
+            "card7 card8 .";
+    }
+}
+@media (hover: hover) and (pointer: fine) {
+    .discover-card img {
+        transition: transform 0.3s ease;
+    }
+
+    .discover-card img:hover {
+        transform: scale(1.05);
+    }
 }
