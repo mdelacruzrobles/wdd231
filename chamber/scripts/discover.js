@@ -24,3 +24,14 @@ attractions.forEach((attraction) => {
     discoverContainer.appendChild(card);
 
 });
+const visitMessage = document.querySelector("#visit-message");
+const currentVisit = Date.now();
+const lastVisit = Number(localStorage.getItem("lastVisit"));
+localStorage.setItem("lastVisit", currentVisit);
+const daysBetweenVisits = (currentVisit - lastVisit) / (1000 * 60 * 60 * 24);
+if (lastVisit === 0) {
+    visitMessage.textContent = "Welcome! Let us know if you have any questions.";
+}
+else {
+    visitMessage.textContent = `Welcome back! Your last visit was ${Math.floor(daysBetweenVisits)} days ago.`;
+}
