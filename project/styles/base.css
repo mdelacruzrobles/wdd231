@@ -1,0 +1,387 @@
+
+
+/************************* Site Wide ************************/
+* {
+    font-family: var(--font-family);
+    box-sizing: border-box;
+}
+:root {
+    --font-family: "Montserrat", sans-serif;
+    --background-color: #14243A;
+    --font-color-heading: #FFFFFF;
+    --accent-color: #16A34A;
+    --footer-background-color: #E2E8F0;
+}
+/*********************Header*********************/
+header {
+    display: grid;
+    grid-template-columns: 60px auto 44px;
+    padding: 5px 0 5px 10px;
+    align-items: center;
+    border-bottom: solid 1px var(--border-color);
+    column-gap: 8px;
+    background-color: var(--background-color);
+}
+
+header img {
+    display: block;
+    width: 60px;
+    height: auto;
+    padding-bottom: 5px;
+}
+
+header span {
+    padding: 5px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--font-color-heading);
+}
+
+/************************* Hamburger ***************************/
+.hamburger {
+    background: none;
+    border: none;
+    color: var(--font-color-heading);
+    cursor: pointer;
+}
+
+.hamburger::before {
+    content: "\2630";
+    font-size: 2rem;
+}
+
+.hamburger.show::before {
+    content: "\00D7";
+}
+
+/************************* Navigation ***************************/
+.navigation {
+    display: none;
+    grid-column: 1/-1;
+    background-color:var(--background-color);
+
+}
+.navigation.show {
+    display: block;
+}
+
+.navigation ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0px;
+}
+
+.navigation a {
+    display: block;
+    padding: .8rem 10px ;
+    color: var(--font-color-heading);
+    text-align: center;
+    text-decoration: none;
+    border-bottom: none;
+    font-weight: 800;
+    width: 100%;
+}
+.navigation li {
+    width: 100%;
+}
+
+.navigation li.current {
+    background-color: var(--accent-color);
+}
+.navigation li.current a {
+    color: var(--font-color-heading);
+}
+.navigation a:hover {
+    background-color: var(--accent-color);
+}
+/********************MAIN***********************/
+.hero {
+    position: relative;
+    width: 100%;
+}
+.hero img {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    text-align: center;
+    color: white;
+    background-color: rgba(20, 36, 58, 0.65);
+    padding: 15px;
+    border-radius: 8px;
+}
+.league-name {
+    color: var(--background-color);
+    font-size: 1rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 0 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #CBD5E1;
+}
+.latest-scores {
+    padding: 20px;
+    background-color: #F1F5F9;
+}
+.latest-scores h2 {
+    text-align: center;
+    color: var(--background-color);
+    margin-bottom: 20px;
+}
+#scores-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+.match-card {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    position: relative;
+    
+}
+.match-score {
+    margin: 0 5px;
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--background-color);
+    white-space: nowrap;
+}
+.match-status {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    position: absolute;
+    top: 12px;
+    right: 12px;
+}
+.match-card img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    margin: 8px;
+}
+.match-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 15px;
+}
+.team {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    gap: 5px;
+    font-weight: 700;
+}
+.team p {
+    font-size: 0.9rem;
+    color: var(--background-color);
+    margin: 0;
+}
+.upcoming-matches {
+    padding: 20px;
+    background-color: #FFFFFF;
+}
+
+.upcoming-matches h2 {
+    text-align: center;
+    color: var(--background-color);
+    margin-bottom: 20px;
+}
+
+#upcoming-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+.match-date {
+    color: #334155;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: center;
+    margin: 10px 0;
+}
+/*****************************PREMIER****************************/
+.league-hero {
+    background-color: var(--background-color);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+.league-hero h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+.league-hero p {
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+.league-results h2 {
+    text-align: center;
+}
+.league-intro {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+    line-height: 1.6;
+}
+.league-intro h2 {
+    margin-bottom: 10px;
+}
+.clubs-section {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.clubs-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.clubs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.club-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    color: #14243A;
+    cursor: pointer;
+}
+
+.club-card img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.club-card p {
+    font-weight: 600;
+    margin-top: 10px;
+}
+.club-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.club-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+#club-dialog {
+    width: 90%;
+    max-width: 450px;
+    border: none;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    color: #14243A;
+    background-color: white;
+    margin: auto;
+}
+#club-dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+#club-dialog img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin: 15px auto;
+}
+#close-dialog {
+    display: block;
+    margin-left: auto;
+    border: none;
+    background: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+.league-standings {
+    padding: 20px;
+    margin: 30px auto;
+    max-width: 1000px;
+}
+.league-standings h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.table-container {
+    overflow-x: auto;
+}
+.league-standings table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    color: #14243A;
+}
+.league-standings th,
+.league-standings td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #E2E8F0;
+}
+.league-standings th {
+    background-color: #14243A;
+    color: white;
+}
+.league-standings tbody tr:nth-child(even) {
+    background-color: #F1F5F9;
+}
+/************************* Footer ***************************/
+footer {
+    background-color: var(--footer-background-color);
+    padding: 8px;
+    text-align: left;
+    margin: 3px;
+}
+footer p {
+    margin: 3px 6px;
+    text-align: center;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    column-gap: 8px;
+}
+
+.social a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    border: var(--border-color) solid 1px;
+    border-radius: 22px;
+}
+
+.social img {
+    width: 22px;
+    height: 22px;
+}
+#chamber-name {
+    font-weight: 800;
+}

@@ -1,0 +1,72 @@
+@media only screen and (min-width: 38rem){
+    /********************HEADER****************************/
+    header {
+        display: flex;
+    }
+    header, main, footer {
+        max-width: 100%;
+        margin: 0 auto;
+    } 
+    .hamburger {
+        display: none;
+    }
+    
+    header span {
+        padding-left: 10px;
+    }
+    /************************* Navigation ***************************/
+    .navigation {
+        display: block;
+        flex: 1;
+        padding: 0 15px;
+        background-color: var(--background-color);
+    }
+    .navigation ul {
+        display: flex;
+        justify-content: space-evenly;
+        gap: 1rem;
+    }
+    .navigation a {
+        display: block;
+
+    }
+     .navigation a:hover {
+        background-color: transparent;
+        color: var(--accent-color);
+    }
+
+    .navigation li.current {
+        background-color: transparent;
+        border-bottom: 2px solid var(--accent-color);
+    }
+
+    .navigation li.current a {
+        color: var(--font-color-heading);
+    }
+    /********************MAIN***********************/
+    .hero img {
+        height: 400px;
+    }
+    .hero-content {
+        width: 70%;
+        max-width: 700px;
+        padding: 25px;
+    }
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    .hero-content p {
+        font-size: 1.2rem;
+    }
+    #scores-container,
+    #upcoming-container,
+    #premier-results,
+    #premier-upcoming {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+    .clubs-grid {
+    grid-template-columns: repeat(5, 1fr);
+}
+}
