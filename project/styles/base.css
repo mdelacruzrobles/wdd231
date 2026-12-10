@@ -385,3 +385,67 @@ footer p {
 #chamber-name {
     font-weight: 800;
 }
+/********** Feedback Form *********/
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background-color: #F1F5F9;
+    border-radius: 8px;
+}
+
+form label {
+    font-weight: bold;
+    color: #14243A;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #CBD5E1;
+    border-radius: 5px;
+    font: inherit;
+}
+
+form button {
+    background-color: #16A34A;
+    color: white;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #15803D;
+}
+/* Feedback Confirmation */
+
+.confirmation-page {
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 1rem;
+    text-align: center;
+}
+.confirmation-card {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background-color: #F1F5F9;
+    border-radius: 8px;
+    text-align: left;
+}
+.confirmation-card h2 {
+    color: #14243A;
+    margin-bottom: 1rem;
+}
+.confirmation-card p {
+    margin: 0.75rem 0;
+    overflow-wrap: anywhere;
+}

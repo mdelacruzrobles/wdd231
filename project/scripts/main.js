@@ -1,6 +1,18 @@
-import { matches } from "../data/matches.mjs";
 import { upcoming } from "../data/upcoming.mjs";
 import { premierLeagueClubs, laLigaClubs } from "../data/clubs.mjs";
+let matches = [];
+async function loadMatches() {
+    try {
+        const response = await fetch("data/matches.json");
+        if (!response.ok) {
+            throw new Error("Could not load match data");
+        }
+        matches = await response.json();
+        displayMatches();
+    } catch (error) {
+        console.error("Error loading matches:", error);
+    }
+}
 const navbuttom  = document.querySelector('#ham-btn');
 const navlink  = document.querySelector('#nav-bar');
 if (navbuttom && navlink) {
@@ -24,6 +36,7 @@ const laligaResults = document.querySelector("#laliga-results");
 const upcomingContainer = document.querySelector("#upcoming-container");
 const premierUpcoming = document.querySelector("#premier-upcoming");
 const laligaUpcoming = document.querySelector("#laliga-upcoming");
+function displayMatches() {
 if (scoresContainer) {
     matches.forEach((match) => {
         const card = document.createElement("section");
@@ -157,6 +170,8 @@ if (laligaResults) {
         laligaResults.appendChild(card);
     });
 }
+}
+loadMatches();
 if (upcomingContainer) {
     upcoming.forEach((match) => {
         const card = document.createElement("section");
@@ -291,6 +306,10 @@ if (laligaUpcoming) {
     });
 }
 const clubDialog = document.querySelector("#club-dialog");
+const favoriteButton = document.querySelector("#favorite-button");
+let selectedClub = null;
+const savedFavorite = localStorage.getItem("favoriteClub");
+let favoriteClub = savedFavorite ? JSON.parse(savedFavorite) : null;
 const closeDialog = document.querySelector("#close-dialog");
 const dialogLogo = document.querySelector("#dialog-logo");
 const dialogName = document.querySelector("#dialog-name");
@@ -312,6 +331,11 @@ if (clubsContainer && clubDialog && dialogLogo && dialogName && dialogStadium &&
         card.addEventListener("click", () => {
             dialogLogo.src = `images/${club.logo}`;
             dialogLogo.alt = `${club.name} logo`;
+            selectedClub = club;
+            favoriteButton.textContent =
+                favoriteClub && favoriteClub.name === club.name
+                    ? "Favorite Saved!"
+                    : "Save as Favorite";
             dialogName.textContent = club.name;
             dialogStadium.textContent = `Stadium: ${club.stadium}`;
             dialogLocation.textContent = `Location: ${club.location}`;
@@ -336,6 +360,11 @@ if (laLigaClubsContainer && clubDialog && dialogLogo && dialogName && dialogStad
         card.addEventListener("click", () => {
             dialogLogo.src = `images/${club.logo}`;
             dialogLogo.alt = `${club.name} logo`;
+            selectedClub = club;
+            favoriteButton.textContent =
+            favoriteClub && favoriteClub.name === club.name
+                ? "Favorite Saved!"
+                : "Save as Favorite";
             dialogName.textContent = club.name;
             dialogStadium.textContent = `Stadium: ${club.stadium || "Information coming soon"}`;
             dialogLocation.textContent = `Location: ${club.location || "Information coming soon"}`;
@@ -349,4 +378,13 @@ if (closeDialog && clubDialog) {
     closeDialog.addEventListener("click", () => {
     clubDialog.close();
 });
+}
+if (favoriteButton) {
+    favoriteButton.addEventListener("click", () => {
+        if (selectedClub) {
+            localStorage.setItem("favoriteClub", JSON.stringify(selectedClub));
+            favoriteClub = selectedClub;
+            favoriteButton.textContent = "Favorite Saved!";
+        }
+    });
 }

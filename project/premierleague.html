@@ -24,9 +24,10 @@
         <button id="ham-btn" class="hamburger"></button>
         <nav id="nav-bar" class="navigation">
         <ul>
-            <li><a href="home.html">Home</a></li>
+            <li><a href="index.html">Home</a></li>
             <li class="current"><a href="premierleague.html">Premier League</a></li>
             <li><a href="laliga.html">La Liga</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
         </ul>
     </nav>
     </header>
@@ -123,13 +124,14 @@
                 </table>
             </div>
         </section>
-        <dialog id="club-dialog">
-            <button id="close-dialog" aria-label="Close dialog">✕</button>
+        <dialog id="club-dialog" aria-labelledby="dialog-name">
+            <button id="close-dialog" type="button" aria-label="Close dialog">✕</button>
             <img id="dialog-logo" src="" alt="">
             <h2 id="dialog-name"></h2>
             <p id="dialog-stadium"></p>
             <p id="dialog-location"></p>
             <p id="dialog-description"></p>
+            <button id="favorite-button" type="button">Save as Favorite</button>
         </dialog>
     </main>
     <footer>

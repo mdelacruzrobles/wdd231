@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Miguel De La Cruz">
+    <meta name="description" content="Send feedback about The Soccer Hub website.">
+    <title>Feedback | The Soccer Hub</title>
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css">
+</head>
+<body>
+    <header>
+        <img src="images/soccerhub.png" alt="Site Logo" width="512" height="512">
+        <span>The Soccer Hub</span>
+        <button id="ham-btn" class="hamburger"></button>
+        <nav id="nav-bar" class="navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="premierleague.html">Premier League</a></li>
+                <li><a href="laliga.html">La Liga</a></li>
+                <li class="current"><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Share Your Feedback</h1>
+        <p>We would love to hear what you think about The Soccer Hub.</p>
+        <form action="form-action.html" method="get">
+            <label for="visitor-name">Your Name</label>
+            <input type="text" id="visitor-name" name="name" required>
+            <label for="visitor-email">Your Email</label>
+            <input type="email" id="visitor-email" name="email" required>
+            <label for="feedback-type">Feedback Type</label>
+            <select id="feedback-type" name="type" required>
+                <option value="">Select an option</option>
+                <option value="Suggestion">Suggestion</option>
+                <option value="Bug Report">Bug Report</option>
+                <option value="General Feedback">General Feedback</option>
+            </select>
+            <label for="feedback-message">Your Message</label>
+            <textarea id="feedback-message" name="message" rows="5" required></textarea>
+            <button type="submit">Submit Feedback</button>
+        </form>
+    </main>
+</body>
+</html>

@@ -17,7 +17,7 @@ export const premierLeagueClubs = [
     name: "Aston Villa", 
     logo: "aston-villa.svg", 
     stadium: "Villa Park", 
-    Location: "Birmingham, England",
+    location: "Birmingham, England",
     description: "Aston Villa is a historic English soccer club based in Birmingham."
     },
     {

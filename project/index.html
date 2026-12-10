@@ -3,72 +3,78 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="The Soccer Hub provides soccer fans with recent match results and upcoming fixtures from the Premier League and La Liga.">
     <meta name="author" content="Miguel De La Cruz">
-    <link rel="stylesheet" href="styles/siteplan.css">
-    <title>The Soccer Hub | Site Plan</title>
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <link rel="icon" href="images/soccerhub.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <meta property="og:title" content="The Soccer Hub | Soccer Scores & Fixtures">
+    <meta property="og:description" content="Stay up to date with the latest Premier League and La Liga scores, upcoming matches, and your favorite soccer teams.">
+    <meta property="og:image" content="https://mdelacruzrobles.github.io/wdd231/project/images/soccerhub.png">
+    <meta property="og:url" content="https://mdelacruzrobles.github.io/wdd231/project/">
+    <meta property="og:type" content="website">
+    <script type="module" src="scripts/main.js"></script>
+    <title>SoccerHub | Home</title>
 </head>
 <body>
     <header>
-    <h1>The Soccer Hub</h1>
-    <p>Website Planning Document</p>
+        <img src="images/soccerhub.png" alt="Site Logo" width="512" height="512">
+        <span>The Soccer Hub</span>
+        <button id="ham-btn" class="hamburger"></button>
+        <nav id="nav-bar" class="navigation">
+        <ul>
+            <li class="current"><a href="index.html">Home</a></li>
+            <li><a href="premierleague.html">Premier League</a></li>
+            <li><a href="laliga.html">La Liga</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
     </header>
-    <main></main>
-        <section>
-            <h2>Site Name</h2>
-            <h3>The Soccer Hub</h3>
-            <p>
-                I chose The Soccer Hub because it represents a central place
-                where soccer fans can find match results and upcoming games
-                from different leagues.
-            </p>
-        </section>
-        <section>
-            <h2>Site Purpose</h2>
-            <p>
-                The Soccer Hub is a website for soccer fans around the world
-                who want to stay informed about the latest match scores and
-                upcoming games. The website provides recent match results,
-                scores, and information about future matches in the Premier
-                League and La Liga.
-            </p>
-        </section>
-        <section>
-            <h2>Scenarios</h2>
-            <ul>
-                <li>Where can I find the latest Manchester United match scores and results?</li>
-                <li>When is Barcelona's next match, and who are they playing?</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Color Scheme</h2>
-            <ul>
-                <li>Navy (#14243A): Used for the header and navigation.</li>
-                <li>White (#FFFFFF): Used for the page background.</li>
-                <li>Green (#16A34A): Used for buttons and accents.</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Typography</h2>
-            <ul>
-                <li>Montserrat: Used for headings and titles.</li>
-                <li>Open Sans: Used for paragraphs and general content.</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Wireframes</h2>
+    <main>
+        <section class="hero">
+            <img src="images/hero-image.jpg"
+                alt="Soccer stadium with a green pitch illuminated by stadium lights"
+                width="1450"
+                height="550">
 
-            <h3>Mobile View</h3>
-            <img src="images/mobile-wireframe.jpg" alt="Mobile homepage wireframe for The Soccer Hub">
-
-            <h3>Desktop View</h3>
-            <img src="images/desktop-wireframe.jpg" alt="Desktop homepage wireframe for The Soccer Hub">
+            <div class="hero-content">
+                <h1>Welcome to The Soccer Hub</h1>
+                <p>Your home for Premier League and La Liga scores, fixtures, and soccer news.</p>
+            </div>
+        </section>
+        <section class="latest-scores">
+        <h2>Latest Scores</h2>
+        <div id="scores-container">
+        </div>
+        </section>
+        <section class="upcoming-matches">
+            <h2>Upcoming Matches</h2>
+            <div id="upcoming-container">
+            </div>
         </section>
     </main>
-    <footer>
-    <p>&copy; 2026 The Soccer Hub | Site Plan</p>
-    <p>Miguel De La Cruz</p>
-</footer>
-
+     <footer>
+        <div class="footer-grid1">
+            <p id="chamber-name">The Soccer Hub</p>
+        </div>
+        <div class="social">
+            <a href="https://github.com/mdelacruzrobles" target="_blank"><img src="images/github.svg" alt="Github" width="16" height="16"></a>
+            <a href="https://www.facebook.com/miguel.delacruz.3538" target="_blank"><img src="images/facebook.svg" alt="Facebook" width="16" height="16"></a>
+            <a href="https://www.instagram.com/mickydlacruz/" target="_blank"><img src="images/instagram.svg" alt="Instagram" width="16" height="16"></a>
+        </div>
+        <div class="footer-grid2">
+            <p>WDD231 Class Project</p>
+            <p>Miguel De La Cruz</p>
+            <p>&copy;<span id="currentyear"></span> The Soccer Hub</p>
+            <p id="lastModified"></p>
+        </div>
+        <a href="attributions.html">Attributions</a>
+        <a href="YOUR-VIDEO-URL" target="_blank" rel="noopener noreferrer">
+            Project Demonstration Video
+        </a>
+    </footer>
 </body>
 </html>
