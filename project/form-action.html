@@ -4,16 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Miguel De La Cruz">
-    <meta name="description" content="View your submitted feedback for The Soccer Hub.">
+    <meta name="description" content="View your submitted feedback and confirmation details after sending your comments to The Soccer Hub.">
+    <meta property="og:title" content="Feedback Submitted | The Soccer Hub">
+    <meta property="og:description" content="View your submitted feedback and confirmation details after sending your comments to The Soccer Hub.">
+    <meta property="og:image" content="https://mdelacruzrobles.github.io/wdd231/project/images/soccerhub.png">
+    <meta property="og:url" content="https://mdelacruzrobles.github.io/wdd231/project/form-action.html">
+    <meta property="og:type" content="website">
     <title>Feedback Submitted | The Soccer Hub</title>
-    <link rel="icon" href="images/favicon.ico">
+    <link rel="icon" href="images/soccerhub.jpg">
     <link rel="stylesheet" href="styles/normalize.css">
     <link rel="stylesheet" href="styles/base.css">
     <link rel="stylesheet" href="styles/large.css">
 </head>
 <body>
     <header>
-        <img src="images/soccerhub.png" alt="Site Logo" width="512" height="512">
+        <img src="images/soccerhub.jpg" alt="Site Logo" width="512" height="512">
         <span>The Soccer Hub</span>
         <button id="ham-btn" class="hamburger"></button>
         <nav id="nav-bar" class="navigation">
@@ -21,6 +26,7 @@
                 <li class="current"><a href="index.html">Home</a></li>
                 <li><a href="premierleague.html">Premier League</a></li>
                 <li><a href="laliga.html">La Liga</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
             </ul>
         </nav>
     </header>
@@ -31,6 +37,26 @@
             <h2>Your Submitted Information</h2>
         </section>
     </main>
-<script type="module" src="scripts/form-action.js"></script>
+    <script type="module" src="scripts/form-action.js"></script>
+    <footer>
+        <div class="footer-grid1">
+            <p id="chamber-name">The Soccer Hub</p>
+        </div>
+        <div class="social">
+            <a href="https://github.com/mdelacruzrobles" target="_blank"><img src="images/github.svg" alt="Github" width="16" height="16"></a>
+            <a href="https://www.facebook.com/miguel.delacruz.3538" target="_blank"><img src="images/facebook.svg" alt="Facebook" width="16" height="16"></a>
+            <a href="https://www.instagram.com/mickydlacruz/" target="_blank"><img src="images/instagram.svg" alt="Instagram" width="16" height="16"></a>
+        </div>
+        <div class="footer-grid2">
+            <p>WDD231 Class Project</p>
+            <p>Miguel De La Cruz</p>
+            <p>&copy;<span id="currentyear"></span> The Soccer Hub</p>
+            <p id="lastModified"></p>
+        </div>
+        <a href="attributions.html">Attributions</a>
+        <a href="YOUR-VIDEO-URL" target="_blank" rel="noopener noreferrer">
+            Project Demonstration Video
+        </a>
+    </footer>
 </body>
 </html>
