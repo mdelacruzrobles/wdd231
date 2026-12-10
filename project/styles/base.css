@@ -272,6 +272,7 @@ header span {
     text-align: center;
     color: #14243A;
     cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .club-card img {
@@ -283,9 +284,6 @@ header span {
 .club-card p {
     font-weight: 600;
     margin-top: 10px;
-}
-.club-card {
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 .club-card:hover {
     transform: translateY(-5px);
